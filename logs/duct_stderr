@@ -1,0 +1,134 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:21:20,149 [    INFO] Validating 101 files
+2026-12-13 02:21:30,447 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:31,358 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:31,483 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:32,118 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:32,856 [    INFO] [1/101] sub-Offenbach/sub-Offenbach_ses-20230125_ecephys.nwb: OK
+2026-12-13 02:21:32,876 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:32,937 [    INFO] [2/101] sub-Offenbach/sub-Offenbach_ses-20230202_ecephys.nwb: OK
+2026-12-13 02:21:32,999 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:33,326 [    INFO] [3/101] sub-Offenbach/sub-Offenbach_ses-20230215_ecephys.nwb: OK
+2026-12-13 02:21:33,528 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:33,666 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:21:34,092 [    INFO] [4/101] sub-Offenbach/sub-Offenbach_ses-20230228_ecephys.nwb: OK
+2026-12-13 02:21:34,219 [    INFO] [5/101] sub-Offenbach/sub-Offenbach_ses-20221223_behavior.nwb: 2 issues
+2026-12-13 02:21:34,546 [    INFO] [6/101] sub-Offenbach/sub-Offenbach_ses-20230123_ecephys.nwb: OK
+2026-12-13 02:21:34,552 [    INFO] [7/101] sub-Offenbach/sub-Offenbach_ses-20230109.nwb: 2 issues
+2026-12-13 02:21:37,610 [    INFO] [8/101] sub-Offenbach/sub-Offenbach_ses-20230209_behavior.nwb: 2 issues
+2026-12-13 02:21:38,275 [    INFO] [9/101] sub-Offenbach/sub-Offenbach_ses-20221220_ecephys.nwb: OK
+2026-12-13 02:21:38,458 [    INFO] [10/101] sub-Offenbach/sub-Offenbach_ses-20230208_ecephys.nwb: OK
+2026-12-13 02:21:38,468 [    INFO] [11/101] sub-Offenbach/sub-Offenbach_ses-20230309_ecephys.nwb: OK
+2026-12-13 02:21:40,076 [    INFO] [12/101] sub-Offenbach/sub-Offenbach_ses-20230315.nwb: 2 issues
+2026-12-13 02:21:41,010 [    INFO] [13/101] sub-Offenbach/sub-Offenbach_ses-20230309_behavior.nwb: 1 issue
+2026-12-13 02:21:41,217 [    INFO] [14/101] sub-Offenbach/sub-Offenbach_ses-20230301_ecephys.nwb: OK
+2026-12-13 02:21:41,551 [    INFO] [15/101] sub-Offenbach/sub-Offenbach_ses-20230117_ecephys.nwb: OK
+2026-12-13 02:21:42,016 [    INFO] [16/101] sub-Offenbach/sub-Offenbach_ses-20230215_behavior.nwb: 1 issue
+2026-12-13 02:21:45,563 [    INFO] [17/101] sub-Offenbach/sub-Offenbach_ses-20221222_ecephys.nwb: OK
+2026-12-13 02:21:45,758 [    INFO] [18/101] sub-Offenbach/sub-Offenbach_ses-20230207_ecephys.nwb: OK
+2026-12-13 02:21:46,071 [    INFO] [19/101] sub-Offenbach/sub-Offenbach_ses-20230315_ecephys.nwb: OK
+2026-12-13 02:21:46,797 [    INFO] [20/101] sub-Offenbach/sub-Offenbach_ses-20230301_behavior.nwb: 1 issue
+2026-12-13 02:21:47,420 [    INFO] [21/101] sub-Offenbach/sub-Offenbach_ses-20230223.nwb: 2 issues
+2026-12-13 02:21:49,024 [    INFO] [22/101] sub-Offenbach/sub-Offenbach_ses-20230120_ecephys.nwb: OK
+2026-12-13 02:21:49,547 [    INFO] [23/101] sub-Offenbach/sub-Offenbach_ses-20230214_behavior.nwb: 2 issues
+2026-12-13 02:21:50,197 [    INFO] [24/101] sub-Offenbach/sub-Offenbach_ses-20230202_behavior.nwb: 1 issue
+2026-12-13 02:21:50,422 [    INFO] [25/101] sub-Offenbach/sub-Offenbach_ses-20230112_behavior.nwb: 1 issue
+2026-12-13 02:21:54,623 [    INFO] [26/101] sub-Offenbach/sub-Offenbach_ses-20230117_behavior.nwb: 2 issues
+2026-12-13 02:21:54,861 [    INFO] [27/101] sub-Offenbach/sub-Offenbach_ses-20230317_behavior.nwb: 2 issues
+2026-12-13 02:21:54,921 [    INFO] [28/101] sub-Offenbach/sub-Offenbach_ses-20230110_ecephys.nwb: OK
+2026-12-13 02:21:56,281 [    INFO] [29/101] sub-Offenbach/sub-Offenbach_ses-20230120_behavior.nwb: 1 issue
+2026-12-13 02:21:56,719 [    INFO] [30/101] sub-Offenbach/sub-Offenbach_ses-20221222_behavior.nwb: 1 issue
+2026-12-13 02:21:57,345 [    INFO] [31/101] sub-Offenbach/sub-Offenbach_ses-20230123_behavior.nwb: 2 issues
+2026-12-13 02:21:58,161 [    INFO] [32/101] sub-Offenbach/sub-Offenbach_ses-20230125_behavior.nwb: 2 issues
+2026-12-13 02:21:59,496 [    INFO] [33/101] sub-Offenbach/sub-Offenbach_ses-20230207_behavior.nwb: 1 issue
+2026-12-13 02:22:00,606 [    INFO] [34/101] sub-Offenbach/sub-Offenbach_ses-20230109_ecephys.nwb: OK
+2026-12-13 02:22:01,623 [    INFO] [35/101] sub-Offenbach/sub-Offenbach_ses-20221220.nwb: 1 issue
+2026-12-13 02:22:03,240 [    INFO] [36/101] sub-Offenbach/sub-Offenbach_ses-20230208_behavior.nwb: 1 issue
+2026-12-13 02:22:03,415 [    INFO] [37/101] sub-Offenbach/sub-Offenbach_ses-20230110_behavior.nwb: 1 issue
+2026-12-13 02:22:03,467 [    INFO] [38/101] sub-Offenbach/sub-Offenbach_ses-20230216_ecephys.nwb: OK
+2026-12-13 02:22:04,346 [    INFO] [39/101] sub-Offenbach/sub-Offenbach_ses-20230317_ecephys.nwb: OK
+2026-12-13 02:22:05,109 [    INFO] [40/101] sub-Offenbach/sub-Offenbach_ses-20230221_behavior.nwb: 2 issues
+2026-12-13 02:22:05,839 [    INFO] [41/101] sub-Offenbach/sub-Offenbach_ses-20230217_behavior.nwb: 2 issues
+2026-12-13 02:22:06,105 [    INFO] [42/101] sub-Offenbach/sub-Offenbach_ses-20230203_behavior.nwb: 2 issues
+2026-12-13 02:22:07,825 [    INFO] [43/101] sub-Offenbach/sub-Offenbach_ses-20230222_ecephys.nwb: OK
+2026-12-13 02:22:08,011 [    INFO] [44/101] sub-Offenbach/sub-Offenbach_ses-20230210_ecephys.nwb: OK
+2026-12-13 02:22:09,874 [    INFO] [45/101] sub-Offenbach/sub-Offenbach_ses-20230209_ecephys.nwb: OK
+2026-12-13 02:22:10,228 [    INFO] [46/101] sub-Offenbach/sub-Offenbach_ses-20230303_ecephys.nwb: OK
+2026-12-13 02:22:10,623 [    INFO] [47/101] sub-Offenbach/sub-Offenbach_ses-20230223_ecephys.nwb: OK
+2026-12-13 02:22:11,176 [    INFO] [48/101] sub-Offenbach/sub-Offenbach_ses-20230216_behavior.nwb: 2 issues
+2026-12-13 02:22:11,546 [    INFO] [49/101] sub-Offenbach/sub-Offenbach_ses-20230203_ecephys.nwb: OK
+2026-12-13 02:22:12,364 [    INFO] [50/101] sub-Offenbach/sub-Offenbach_ses-20230210_behavior.nwb: 1 issue
+2026-12-13 02:22:15,512 [    INFO] [51/101] sub-Offenbach/sub-Offenbach_ses-20230308_ecephys.nwb: OK
+2026-12-13 02:22:15,680 [    INFO] [52/101] sub-Offenbach/sub-Offenbach_ses-20230112_ecephys.nwb: OK
+2026-12-13 02:22:16,722 [    INFO] [53/101] sub-Offenbach/sub-Offenbach_ses-20230303_behavior.nwb: 1 issue
+2026-12-13 02:22:18,137 [    INFO] [54/101] sub-Offenbach/sub-Offenbach_ses-20230308_behavior.nwb: 1 issue
+2026-12-13 02:22:20,188 [    INFO] [55/101] sub-Offenbach/sub-Offenbach_ses-20230222_behavior.nwb: 2 issues
+2026-12-13 02:22:20,344 [    INFO] [56/101] sub-Offenbach/sub-Offenbach_ses-20230214_ecephys.nwb: OK
+2026-12-13 02:22:20,626 [    INFO] [57/101] sub-Offenbach/sub-Offenbach_ses-20230221_ecephys.nwb: OK
+2026-12-13 02:22:20,940 [    INFO] [58/101] sub-Offenbach/sub-Offenbach_ses-20230217_ecephys.nwb: OK
+2026-12-13 02:22:21,171 [    INFO] [59/101] sub-Offenbach/sub-Offenbach_ses-20230113_behavior.nwb: 2 issues
+2026-12-13 02:22:21,245 [    INFO] [60/101] sub-Offenbach/sub-Offenbach_ses-20230113_ecephys.nwb: OK
+2026-12-13 02:22:22,972 [    INFO] [61/101] sub-Offenbach/sub-Offenbach_ses-20230228.nwb: 2 issues
+2026-12-13 02:22:25,588 [    INFO] [62/101] sub-Lalo/sub-Lalo_ses-20230303_ecephys.nwb: OK
+2026-12-13 02:22:26,110 [    INFO] [63/101] sub-Lalo/sub-Lalo_ses-20230223_ecephys.nwb: OK
+2026-12-13 02:22:26,158 [    INFO] [64/101] sub-Lalo/sub-Lalo_ses-20230209_ecephys.nwb: OK
+2026-12-13 02:22:26,279 [    INFO] [65/101] sub-Lalo/sub-Lalo_ses-20230309_behavior.nwb: 2 issues
+2026-12-13 02:22:26,907 [    INFO] [66/101] sub-Lalo/sub-Lalo_ses-20230228.nwb: 1 issue
+2026-12-13 02:22:27,017 [    INFO] [67/101] sub-Lalo/sub-Lalo_ses-20230214_ecephys.nwb: OK
+2026-12-13 02:22:28,033 [    INFO] [68/101] sub-Lalo/sub-Lalo_ses-20230317_behavior.nwb: 2 issues
+2026-12-13 02:22:28,691 [    INFO] [69/101] sub-Lalo/sub-Lalo_ses-20230208_ecephys.nwb: OK
+2026-12-13 02:22:30,524 [    INFO] [70/101] sub-Lalo/sub-Lalo_ses-20230125_behavior.nwb: 2 issues
+2026-12-13 02:22:31,292 [    INFO] [71/101] sub-Lalo/sub-Lalo_ses-20230120_ecephys.nwb: OK
+2026-12-13 02:22:31,540 [    INFO] [72/101] sub-Lalo/sub-Lalo_ses-20230215_ecephys.nwb: OK
+2026-12-13 02:22:32,259 [    INFO] [73/101] sub-Lalo/sub-Lalo_ses-20230123_behavior.nwb: 2 issues
+2026-12-13 02:22:34,297 [    INFO] [74/101] sub-Lalo/sub-Lalo_ses-20230222_ecephys.nwb: OK
+2026-12-13 02:22:35,182 [    INFO] [75/101] sub-Lalo/sub-Lalo_ses-20230217_ecephys.nwb: OK
+2026-12-13 02:22:35,230 [    INFO] [76/101] sub-Lalo/sub-Lalo_ses-20230307_ecephys.nwb: OK
+2026-12-13 02:22:35,444 [    INFO] [77/101] sub-Lalo/sub-Lalo_ses-20230315_ecephys.nwb: OK
+2026-12-13 02:22:35,932 [    INFO] [78/101] sub-Lalo/sub-Lalo_ses-20230210_behavior.nwb: 1 issue
+2026-12-13 02:22:36,712 [    INFO] [79/101] sub-Lalo/sub-Lalo_ses-20230309_ecephys.nwb: OK
+2026-12-13 02:22:37,835 [    INFO] [80/101] sub-Lalo/sub-Lalo_ses-20230210_ecephys.nwb: OK
+2026-12-13 02:22:38,584 [    INFO] [81/101] sub-Lalo/sub-Lalo_ses-20230120_behavior.nwb: 2 issues
+2026-12-13 02:22:39,773 [    INFO] [82/101] sub-Lalo/sub-Lalo_ses-20230228_ecephys.nwb: OK
+2026-12-13 02:22:40,226 [    INFO] [83/101] sub-Lalo/sub-Lalo_ses-20230317_ecephys.nwb: OK
+2026-12-13 02:22:40,465 [    INFO] [84/101] sub-Lalo/sub-Lalo_ses-20230308_ecephys.nwb: OK
+2026-12-13 02:22:42,027 [    INFO] [85/101] sub-Lalo/sub-Lalo_ses-20230222_behavior.nwb: 1 issue
+2026-12-13 02:22:43,786 [    INFO] [86/101] sub-Lalo/sub-Lalo_ses-20230216_behavior.nwb: 2 issues
+2026-12-13 02:22:44,084 [    INFO] [87/101] sub-Lalo/sub-Lalo_ses-20230214_behavior.nwb: 2 issues
+2026-12-13 02:22:45,149 [    INFO] [88/101] sub-Lalo/sub-Lalo_ses-20230308_behavior.nwb: 2 issues
+2026-12-13 02:22:45,702 [    INFO] [89/101] sub-Lalo/sub-Lalo_ses-20230216_ecephys.nwb: OK
+2026-12-13 02:22:46,148 [    INFO] [90/101] sub-Lalo/sub-Lalo_ses-20230221_ecephys.nwb: OK
+2026-12-13 02:22:48,753 [    INFO] [91/101] sub-Lalo/sub-Lalo_ses-20230223.nwb: 1 issue
+2026-12-13 02:22:49,696 [    INFO] [92/101] sub-Lalo/sub-Lalo_ses-20230215_behavior.nwb: 1 issue
+2026-12-13 02:22:50,843 [    INFO] [93/101] sub-Lalo/sub-Lalo_ses-20230307_behavior.nwb: 1 issue
+2026-12-13 02:22:50,977 [    INFO] [94/101] sub-Lalo/sub-Lalo_ses-20230208_behavior.nwb: 2 issues
+2026-12-13 02:22:52,287 [    INFO] [95/101] sub-Lalo/sub-Lalo_ses-20230221_behavior.nwb: 1 issue
+2026-12-13 02:22:52,804 [    INFO] [96/101] sub-Lalo/sub-Lalo_ses-20230217_behavior.nwb: 1 issue
+2026-12-13 02:22:52,902 [    INFO] [97/101] sub-Lalo/sub-Lalo_ses-20230209_behavior.nwb: 2 issues
+2026-12-13 02:22:53,052 [    INFO] [98/101] sub-Lalo/sub-Lalo_ses-20230125_ecephys.nwb: OK
+2026-12-13 02:22:53,322 [    INFO] [99/101] sub-Lalo/sub-Lalo_ses-20230123_ecephys.nwb: OK
+2026-12-13 02:22:54,136 [    INFO] [100/101] sub-Lalo/sub-Lalo_ses-20230315.nwb: 1 issue
+2026-12-13 02:22:57,908 [    INFO] [101/101] sub-Lalo/sub-Lalo_ses-20230303_behavior.nwb: 2 issues
+2026-12-13 02:22:59,058 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 180
+By severity:
+  ERROR: 4
+  WARNING: 75
+  INFO: 101
+By validator:
+  dandi: 101
+  nwbinspector: 79
+By standard:
+  DANDI-LAYOUT: 101
+  N/A: 79
+2026-12-13 02:22:59,058 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.21.17Z-3909.log
+2026-12-13 02:22:59,685 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.22.59Z-27168.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

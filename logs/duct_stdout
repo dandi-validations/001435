@@ -1,0 +1,140 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001435 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230223.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230228.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230223_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230228_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230315.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230317_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20221220.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230109.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230317_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20221220_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230315_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230109_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230223.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230228.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230223_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230315.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230317_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230228_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230317_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230315_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230120_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230125_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230123_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230208_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230209_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230123_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230210_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230214_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230209_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230120_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230216_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230216_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230208_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230215_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230214_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230303_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230221_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230217_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230308_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230303_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230309_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230125_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230308_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20221223_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230307_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20221222_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230110_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230113_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230117_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230112_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230120_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230123_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230113_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230125_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230309_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230125_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230203_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230222_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230207_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230202_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230117_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230209_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230209_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230210_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230214_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230123_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230216_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230214_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230217_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230208_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230221_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230221_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230222_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230203_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230301_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230215_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230217_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230222_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230216_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230309_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230308_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230303_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230210_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230217_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230215_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230307_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230221_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230110_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20221222_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230120_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230112_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Lalo/sub-Lalo_ses-20230222_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230202_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230207_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230208_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230210_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230215_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230301_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230303_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230308_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001435/sub-Offenbach/sub-Offenbach_ses-20230309_behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 101)
+Registered 101 of 101 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001435 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001435/001435/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001435/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
